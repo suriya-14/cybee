@@ -1,0 +1,116 @@
+:root {
+    --bg: #0b1220;
+    --panel: #0f1724;
+    --accent: #1e90ff;
+    --muted: #9aa8bf;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: #e6eef8;
+}
+
+/* Top Bar */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: linear-gradient(90deg, #071025, #0b1730);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.controls button {
+    margin-left: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Main Layout */
+.main {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    height: calc(100vh - 140px);
+}
+
+/* Graph Section */
+.graph {
+    flex: 1;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    padding: 8px;
+}
+
+/* Side Panel */
+.panel {
+    width: 360px;
+    background: var(--panel);
+    border-radius: 12px;
+    padding: 12px;
+    overflow: auto;
+}
+
+/* Events List */
+.events {
+    white-space: pre-wrap;
+    color: var(--muted);
+    font-size: 13px;
+    background: transparent;
+    border: none;
+}
+
+.event.threat {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 4px;
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+.event.safe {
+    background-color: var(--accent);
+    color: white;
+    padding: 4px;
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+/* Footer */
+.foot {
+    padding: 12px;
+    text-align: center;
+    color: var(--muted);
+}
+
+/* Popup Alerts */
+.popup {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    z-index: 9999;
+    box-shadow: 0 0 10px #000;
+    font-weight: bold;
+    animation: fadein 0.3s ease-in-out;
+}
+
+/* Optional: simple fade-in animation for popups */
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
